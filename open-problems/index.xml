@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Open Problems | Xiaoyan Zhang</title><link>https://lcs.ios.ac.cn/~zhangxy/open-problems/</link><atom:link href="https://lcs.ios.ac.cn/~zhangxy/open-problems/index.xml" rel="self" type="application/rss+xml"/><description>Open Problems</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Wed, 17 Jul 2024 00:00:00 +0000</lastBuildDate><image><url>https://lcs.ios.ac.cn/~zhangxy/media/icon_hu_15490bd64b20e8d9.png</url><title>Open Problems</title><link>https://lcs.ios.ac.cn/~zhangxy/open-problems/</link></image><item><title>Randomness of Index Sets</title><link>https://lcs.ios.ac.cn/~zhangxy/open-problems/randomness-of-index-sets/</link><pubDate>Wed, 17 Jul 2024 00:00:00 +0000</pubDate><guid>https://lcs.ios.ac.cn/~zhangxy/open-problems/randomness-of-index-sets/</guid><description>&lt;p&gt;Let $U$ be a universal prefix-free Turing machine.&lt;/p&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Open Problems | Xiaoyan Zhang</title><link>https://xiaoxiaomeow.github.io/website/open-problems/</link><atom:link href="https://xiaoxiaomeow.github.io/website/open-problems/index.xml" rel="self" type="application/rss+xml"/><description>Open Problems</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Wed, 17 Jul 2024 00:00:00 +0000</lastBuildDate><image><url>https://xiaoxiaomeow.github.io/website/media/icon_hu_15490bd64b20e8d9.png</url><title>Open Problems</title><link>https://xiaoxiaomeow.github.io/website/open-problems/</link></image><item><title>Randomness of Index Sets</title><link>https://xiaoxiaomeow.github.io/website/open-problems/randomness-of-index-sets/</link><pubDate>Wed, 17 Jul 2024 00:00:00 +0000</pubDate><guid>https://xiaoxiaomeow.github.io/website/open-problems/randomness-of-index-sets/</guid><description>&lt;p&gt;Let $U$ be a universal prefix-free Turing machine.&lt;/p&gt;
 &lt;p&gt;Given $X\subset\omega$, let $\Omega\[X\]=\sum_{U(\sigma)\downarrow\in X}2^{-|\sigma|}$.&lt;/p&gt;
 &lt;p&gt;The following are straight forward observations:&lt;/p&gt;
 &lt;ul&gt;
@@ -13,7 +13,7 @@
 &lt;li&gt;If $X$ is $\Sigma^0_n$-complete then $\Omega\[X\]$ is random.
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Question.&lt;/strong&gt; If $X$ is $\Sigma^0_3$-complete, can $A\[X\]$ be $2$-random? Can $A\[X\]$ be not $2$-random?&lt;/p&gt;</description></item><item><title>$n$-r.e. plus left-r.e.</title><link>https://lcs.ios.ac.cn/~zhangxy/open-problems/n-r.e.-plus-left-r.e/</link><pubDate>Wed, 01 Nov 2023 00:00:00 +0000</pubDate><guid>https://lcs.ios.ac.cn/~zhangxy/open-problems/n-r.e.-plus-left-r.e/</guid><description>&lt;h3 id="definitions"&gt;Definitions&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Question.&lt;/strong&gt; If $X$ is $\Sigma^0_3$-complete, can $A\[X\]$ be $2$-random? Can $A\[X\]$ be not $2$-random?&lt;/p&gt;</description></item><item><title>$n$-r.e. plus left-r.e.</title><link>https://xiaoxiaomeow.github.io/website/open-problems/n-r.e.-plus-left-r.e/</link><pubDate>Wed, 01 Nov 2023 00:00:00 +0000</pubDate><guid>https://xiaoxiaomeow.github.io/website/open-problems/n-r.e.-plus-left-r.e/</guid><description>&lt;h3 id="definitions"&gt;Definitions&lt;/h3&gt;
 &lt;p&gt;Let $A\subset\omega$. $A$ is &lt;strong&gt;$n$-r.e.&lt;/strong&gt; if there is a computable function $f(a,s)$ such that for all $a\in\omega$,&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;$f(a,0)=0$,&lt;/li&gt;
@@ -36,7 +36,7 @@
 &lt;ul&gt;
 &lt;li&gt;open problem -
 &lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Disk Game</title><link>https://lcs.ios.ac.cn/~zhangxy/open-problems/disk-game/</link><pubDate>Wed, 01 Nov 2023 00:00:00 +0000</pubDate><guid>https://lcs.ios.ac.cn/~zhangxy/open-problems/disk-game/</guid><description>&lt;h3 id="the-game"&gt;The game&lt;/h3&gt;
+&lt;/ul&gt;</description></item><item><title>Disk Game</title><link>https://xiaoxiaomeow.github.io/website/open-problems/disk-game/</link><pubDate>Wed, 01 Nov 2023 00:00:00 +0000</pubDate><guid>https://xiaoxiaomeow.github.io/website/open-problems/disk-game/</guid><description>&lt;h3 id="the-game"&gt;The game&lt;/h3&gt;
 &lt;p&gt;Given parameters $(l,c,q)$. For convenience you can assume that $l$ is very large, $c=4$ and $q=1/2$. Consider the following game between a &lt;strong&gt;coder&lt;/strong&gt; and a &lt;strong&gt;destroyer&lt;/strong&gt;. The coder has spaces $f(\tau)$ indexed by $\tau\in 2^{\leq l}$ (all binary strings of length $\leq l$ which are called codes). He will allocate sources, which are also binary strings of length $\leq l$, into these $f(\tau)$. He will follow some requirements when doing the allocation.&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;Each source $\sigma\in 2^{\leq l}$ is in $f(\tau)$ for some undestroyed $\tau$.&lt;/li&gt;
@@ -51,7 +51,7 @@
 &lt;/ul&gt;
 &lt;p&gt;The destroyer wins if the coder cannot meet the requirements before the end of the $(2^l\cdot q)^\text{th}$ round. The coder wins if he survives this number of rounds.&lt;/p&gt;
 &lt;h3 id="the-problem"&gt;The problem&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Question.&lt;/strong&gt; Is there $c$ and $q$ such that the coder wins in the game $(l,c,q)$ for all $l$? What is the winning strategy?&lt;/p&gt;</description></item><item><title>String Cover</title><link>https://lcs.ios.ac.cn/~zhangxy/open-problems/string-cover/</link><pubDate>Wed, 01 Nov 2023 00:00:00 +0000</pubDate><guid>https://lcs.ios.ac.cn/~zhangxy/open-problems/string-cover/</guid><description>&lt;h3 id="definitions"&gt;Definitions&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Question.&lt;/strong&gt; Is there $c$ and $q$ such that the coder wins in the game $(l,c,q)$ for all $l$? What is the winning strategy?&lt;/p&gt;</description></item><item><title>String Cover</title><link>https://xiaoxiaomeow.github.io/website/open-problems/string-cover/</link><pubDate>Wed, 01 Nov 2023 00:00:00 +0000</pubDate><guid>https://xiaoxiaomeow.github.io/website/open-problems/string-cover/</guid><description>&lt;h3 id="definitions"&gt;Definitions&lt;/h3&gt;
 &lt;p&gt;Let $K(\cdot)$ denote the
 . $2^{&lt;\omega}$ is the set of all binary strings of finite length. $\log$ is the logarithm with base $2$.&lt;/p&gt;
 &lt;p&gt;For $\sigma\in 2^{&lt;\omega}$, an $(n,c)$-cover of $\sigma$ is a finite set of strings $A_\sigma$ such that&lt;/p&gt;
@@ -67,7 +67,7 @@
 &lt;ul&gt;
 &lt;li&gt;article -
 &lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Even Number Game</title><link>https://lcs.ios.ac.cn/~zhangxy/open-problems/even-number-game/</link><pubDate>Thu, 06 Apr 2023 00:00:00 +0000</pubDate><guid>https://lcs.ios.ac.cn/~zhangxy/open-problems/even-number-game/</guid><description>&lt;h3 id="the-game"&gt;The game&lt;/h3&gt;
+&lt;/ul&gt;</description></item><item><title>Even Number Game</title><link>https://xiaoxiaomeow.github.io/website/open-problems/even-number-game/</link><pubDate>Thu, 06 Apr 2023 00:00:00 +0000</pubDate><guid>https://xiaoxiaomeow.github.io/website/open-problems/even-number-game/</guid><description>&lt;h3 id="the-game"&gt;The game&lt;/h3&gt;
 &lt;p&gt;Given $k$, consider the following game of $2$ players. In each round,&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;player 1 chooses a set $R$ of $k$ natural numbers that he has not yet chosen earlier&lt;/li&gt;
@@ -87,7 +87,7 @@ wins.&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;open problem -
 &lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>VCD vs. RTD</title><link>https://lcs.ios.ac.cn/~zhangxy/open-problems/vcd-and-rtd/</link><pubDate>Tue, 28 Mar 2023 00:00:00 +0000</pubDate><guid>https://lcs.ios.ac.cn/~zhangxy/open-problems/vcd-and-rtd/</guid><description>&lt;h3 id="definitions"&gt;Definitions&lt;/h3&gt;
+&lt;/ul&gt;</description></item><item><title>VCD vs. RTD</title><link>https://xiaoxiaomeow.github.io/website/open-problems/vcd-and-rtd/</link><pubDate>Tue, 28 Mar 2023 00:00:00 +0000</pubDate><guid>https://xiaoxiaomeow.github.io/website/open-problems/vcd-and-rtd/</guid><description>&lt;h3 id="definitions"&gt;Definitions&lt;/h3&gt;
 &lt;p&gt;Given $n$, let $2^n$ be the set of all $n$-bits binary strings, and $[n]=\\{0,1,\cdots,n-1\\}$. Given a class $\mathcal{C}\subset 2^n$.&lt;/p&gt;
 &lt;p&gt;The &lt;strong&gt;VC dimension&lt;/strong&gt;, $\text{VCD}(\mathcal{C})$ is the maximum $|A|$ such that each binary string on $A$ can be extended to a member in $\mathcal{C}$, i.e.&lt;/p&gt;
 $$\text{VCD}(\mathcal{C})=\max\\{|A|:A\subset [n],|\\{c\upharpoonright_A:c\in\mathcal{C}\\}|=2^{|A|}\\}$$&lt;p&gt;The &lt;strong&gt;best-case teaching dimension&lt;/strong&gt;, $\text{TD}_{min}(\mathcal{C})$ is the minimum $|B|$ such that the restriction of some $c\in\mathcal{C}$ on $B$ is enough to identify that element in $\mathcal{C}$, i.e.&lt;/p&gt;

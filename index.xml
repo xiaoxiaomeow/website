@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Xiaoyan Zhang</title><link>https://lcs.ios.ac.cn/~zhangxy/</link><atom:link href="https://lcs.ios.ac.cn/~zhangxy/index.xml" rel="self" type="application/rss+xml"/><description>Xiaoyan Zhang</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Mon, 24 Oct 2022 00:00:00 +0000</lastBuildDate><image><url>https://lcs.ios.ac.cn/~zhangxy/media/icon_hu_15490bd64b20e8d9.png</url><title>Xiaoyan Zhang</title><link>https://lcs.ios.ac.cn/~zhangxy/</link></image><item><title>A variant of Chaitin's Omega function</title><link>https://lcs.ios.ac.cn/~zhangxy/publications/a-variant-of-chaitins-omega-function/</link><pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate><guid>https://lcs.ios.ac.cn/~zhangxy/publications/a-variant-of-chaitins-omega-function/</guid><description>&lt;h3 id="abstract"&gt;Abstract&lt;/h3&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Xiaoyan Zhang</title><link>https://xiaoxiaomeow.github.io/website/</link><atom:link href="https://xiaoxiaomeow.github.io/website/index.xml" rel="self" type="application/rss+xml"/><description>Xiaoyan Zhang</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Mon, 24 Oct 2022 00:00:00 +0000</lastBuildDate><image><url>https://xiaoxiaomeow.github.io/website/media/icon_hu_15490bd64b20e8d9.png</url><title>Xiaoyan Zhang</title><link>https://xiaoxiaomeow.github.io/website/</link></image><item><title>A variant of Chaitin's Omega function</title><link>https://xiaoxiaomeow.github.io/website/publications/a-variant-of-chaitins-omega-function/</link><pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate><guid>https://xiaoxiaomeow.github.io/website/publications/a-variant-of-chaitins-omega-function/</guid><description>&lt;h3 id="abstract"&gt;Abstract&lt;/h3&gt;
 &lt;p&gt;We investigate the continuous function $f$ defined by&lt;/p&gt;
 &lt;p&gt;$x\mapsto \sum_{\sigma\le_L x }2^{-K(\sigma)}$&lt;/p&gt;
 &lt;p&gt;as a variant of Chaitin&amp;rsquo;s Omega from the perspective of analysis, computability, and algorithmic randomness. Among other results, we obtain that: (i) $f$ is differentiable precisely at density random points; (ii) $f(x)$ is $x$-random if and only if $x$ is weakly low for $K$ (low for $\Omega$); (iii) the range of $f$ is a null, nowhere dense, perfect $\Pi^0_1(\emptyset')$ class with Hausdorff dimension $1$; (iv) $f(x)\oplus x\ge_T\emptyset'$ for all $x$; (v) there are $2^{\aleph_0}$ many $x$ such that $f(x)$ is not 1-random; (vi) $f$ is not Turing invariant but is Turing invariant on the ideal of $K$-trivial reals. We also discuss the connection between $f$ and other variants of Omega.&lt;/p&gt;
@@ -9,7 +9,7 @@
 &lt;/li&gt;
 &lt;li&gt;
 &lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Collision-resistant hash-shuffles on the reals</title><link>https://lcs.ios.ac.cn/~zhangxy/publications/collision-resistant-hash-shuffles-on-the-reals/</link><pubDate>Sun, 05 Jan 2025 00:00:00 +0000</pubDate><guid>https://lcs.ios.ac.cn/~zhangxy/publications/collision-resistant-hash-shuffles-on-the-reals/</guid><description>&lt;h3 id="abstract"&gt;Abstract&lt;/h3&gt;
+&lt;/ul&gt;</description></item><item><title>Collision-resistant hash-shuffles on the reals</title><link>https://xiaoxiaomeow.github.io/website/publications/collision-resistant-hash-shuffles-on-the-reals/</link><pubDate>Sun, 05 Jan 2025 00:00:00 +0000</pubDate><guid>https://xiaoxiaomeow.github.io/website/publications/collision-resistant-hash-shuffles-on-the-reals/</guid><description>&lt;h3 id="abstract"&gt;Abstract&lt;/h3&gt;
 &lt;p&gt;Oneway real functions are effective maps on positive-measure sets of reals that preserve randomness and have no effective probabilistic inversions. We construct a oneway real function which is collision-resistant: the probability of effectively producing distinct reals with the same image is zero, and each real has uncountable inverse image.&lt;/p&gt;
 &lt;h3 id="content-overview"&gt;Content Overview&lt;/h3&gt;
 &lt;p&gt;We regard a Turing functional $f$ as a (possibly partial) map (function) from $2^\omega$ to $2^\omega$, that is, $f(x)$ is the real $y$ such that $y(n)=f^x(n)$ (the output of $f$ with oracle $x$ and input $n$) for all $n$. In this way we can talk about functions from $2^\omega$ to $2^\omega$ and the partial computable ones. Let $\mathsf{ML}$ be the collection of all Martin-Löf random reals.&lt;/p&gt;
@@ -39,7 +39,7 @@ $$\{r:g(r)=(x,z),x\neq z,f(x)=f(z)\}$$&lt;p&gt;which are the random oracles on w
 &lt;/li&gt;
 &lt;li&gt;
 &lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Complexity of inversion of functions on the reals</title><link>https://lcs.ios.ac.cn/~zhangxy/publications/complexity-of-inversion-of-functions-on-the-reals/</link><pubDate>Tue, 10 Dec 2024 00:00:00 +0000</pubDate><guid>https://lcs.ios.ac.cn/~zhangxy/publications/complexity-of-inversion-of-functions-on-the-reals/</guid><description>&lt;h3 id="abstract"&gt;Abstract&lt;/h3&gt;
+&lt;/ul&gt;</description></item><item><title>Complexity of inversion of functions on the reals</title><link>https://xiaoxiaomeow.github.io/website/publications/complexity-of-inversion-of-functions-on-the-reals/</link><pubDate>Tue, 10 Dec 2024 00:00:00 +0000</pubDate><guid>https://xiaoxiaomeow.github.io/website/publications/complexity-of-inversion-of-functions-on-the-reals/</guid><description>&lt;h3 id="abstract"&gt;Abstract&lt;/h3&gt;
 &lt;p&gt;We study the complexity of deterministic and probabilistic inversions of partial computable functions on the reals.&lt;/p&gt;
 &lt;h3 id="content-overview"&gt;Content Overview&lt;/h3&gt;
 &lt;p&gt;We regard a Turing functional $f$ as a (possibly partial) map (function) from $2^\omega$ to $2^\omega$, that is, $f(x)$ is the real $y$ such that $y(n)=f^x(n)$ (the output of $f$ with oracle $x$ and input $n$) for all $n$. In this way we can talk about functions from $2^\omega$ to $2^\omega$ and the partial computable ones. Let $\mathsf{ML}$ be the collection of all Martin-Löf random reals.&lt;/p&gt;
@@ -81,7 +81,7 @@ $$R_{f,g}=\{(y,r):f(g(y,r))=y\}.$$&lt;p&gt;Given partial computable $f$, we defi
 &lt;ul&gt;
 &lt;li&gt;talk -
 &lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Randomness of Index Sets</title><link>https://lcs.ios.ac.cn/~zhangxy/open-problems/randomness-of-index-sets/</link><pubDate>Wed, 17 Jul 2024 00:00:00 +0000</pubDate><guid>https://lcs.ios.ac.cn/~zhangxy/open-problems/randomness-of-index-sets/</guid><description>&lt;p&gt;Let $U$ be a universal prefix-free Turing machine.&lt;/p&gt;
+&lt;/ul&gt;</description></item><item><title>Randomness of Index Sets</title><link>https://xiaoxiaomeow.github.io/website/open-problems/randomness-of-index-sets/</link><pubDate>Wed, 17 Jul 2024 00:00:00 +0000</pubDate><guid>https://xiaoxiaomeow.github.io/website/open-problems/randomness-of-index-sets/</guid><description>&lt;p&gt;Let $U$ be a universal prefix-free Turing machine.&lt;/p&gt;
 &lt;p&gt;Given $X\subset\omega$, let $\Omega\[X\]=\sum_{U(\sigma)\downarrow\in X}2^{-|\sigma|}$.&lt;/p&gt;
 &lt;p&gt;The following are straight forward observations:&lt;/p&gt;
 &lt;ul&gt;
@@ -96,7 +96,7 @@ $$R_{f,g}=\{(y,r):f(g(y,r))=y\}.$$&lt;p&gt;Given partial computable $f$, we defi
 &lt;li&gt;If $X$ is $\Sigma^0_n$-complete then $\Omega\[X\]$ is random.
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Question.&lt;/strong&gt; If $X$ is $\Sigma^0_3$-complete, can $A\[X\]$ be $2$-random? Can $A\[X\]$ be not $2$-random?&lt;/p&gt;</description></item><item><title>Computable one-way functions on the reals</title><link>https://lcs.ios.ac.cn/~zhangxy/events/2024singaporecomp/</link><pubDate>Mon, 15 Jul 2024 00:00:00 +0000</pubDate><guid>https://lcs.ios.ac.cn/~zhangxy/events/2024singaporecomp/</guid><description>&lt;h3 id="abstract"&gt;Abstract&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Question.&lt;/strong&gt; If $X$ is $\Sigma^0_3$-complete, can $A\[X\]$ be $2$-random? Can $A\[X\]$ be not $2$-random?&lt;/p&gt;</description></item><item><title>Computable one-way functions on the reals</title><link>https://xiaoxiaomeow.github.io/website/events/2024singaporecomp/</link><pubDate>Mon, 15 Jul 2024 00:00:00 +0000</pubDate><guid>https://xiaoxiaomeow.github.io/website/events/2024singaporecomp/</guid><description>&lt;h3 id="abstract"&gt;Abstract&lt;/h3&gt;
 &lt;p&gt;One-way functions are the functions that are easy to compute but hard to invert. In terms of oracle Turing machines, we can formalize the notion of computable functions from reals to reals, and define it to be one-way if computable functions almost everywhere fails to invert it. We show that there is a total randomness-preserving surjective one-way function. We then observe that a computable function &amp;ldquo;being total&amp;rdquo;, &amp;ldquo;being injective&amp;rdquo; and &amp;ldquo;being one-way&amp;rdquo; is incompatible, and study if we can weaken these conditions to make them compatible.&lt;/p&gt;
 &lt;h3 id="links-and-resources"&gt;Links and resources&lt;/h3&gt;
 &lt;ul&gt;
@@ -107,7 +107,7 @@ $$R_{f,g}=\{(y,r):f(g(y,r))=y\}.$$&lt;p&gt;Given partial computable $f$, we defi
 &lt;ul&gt;
 &lt;li&gt;article -
 &lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Dimensionality and randomness</title><link>https://lcs.ios.ac.cn/~zhangxy/events/2024singaporemath/</link><pubDate>Thu, 11 Jul 2024 00:00:00 +0000</pubDate><guid>https://lcs.ios.ac.cn/~zhangxy/events/2024singaporemath/</guid><description>&lt;h3 id="abstract"&gt;Abstract&lt;/h3&gt;
+&lt;/ul&gt;</description></item><item><title>Dimensionality and randomness</title><link>https://xiaoxiaomeow.github.io/website/events/2024singaporemath/</link><pubDate>Thu, 11 Jul 2024 00:00:00 +0000</pubDate><guid>https://xiaoxiaomeow.github.io/website/events/2024singaporemath/</guid><description>&lt;h3 id="abstract"&gt;Abstract&lt;/h3&gt;
 &lt;p&gt;The deficiency of a string is the maximum number of bits it can be compressed. We study sets of strings with finite (bounded) deficiency, which are called incompressible sets. Among them, observation shows that &amp;ldquo;thin&amp;rdquo; ones cannot be effectively transformed into &amp;ldquo;fat&amp;rdquo; ones unless they are complete. For example, a random real cannot compute an incompressible tree with infinitely many paths unless it is complete. In this talk, we provide several theorems in this form, and quantify what conditions are needed on the fat set to prevent it from being computed from a thin one.&lt;/p&gt;
 &lt;h3 id="links-and-resources"&gt;Links and resources&lt;/h3&gt;
 &lt;ul&gt;
@@ -120,7 +120,7 @@ $$R_{f,g}=\{(y,r):f(g(y,r))=y\}.$$&lt;p&gt;Given partial computable $f$, we defi
 &lt;/li&gt;
 &lt;li&gt;article -
 &lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Computable one-way functions on the reals</title><link>https://lcs.ios.ac.cn/~zhangxy/publications/computable-one-way-functions-on-the-reals/</link><pubDate>Sat, 22 Jun 2024 00:00:00 +0000</pubDate><guid>https://lcs.ios.ac.cn/~zhangxy/publications/computable-one-way-functions-on-the-reals/</guid><description>&lt;h3 id="abstract"&gt;Abstract&lt;/h3&gt;
+&lt;/ul&gt;</description></item><item><title>Computable one-way functions on the reals</title><link>https://xiaoxiaomeow.github.io/website/publications/computable-one-way-functions-on-the-reals/</link><pubDate>Sat, 22 Jun 2024 00:00:00 +0000</pubDate><guid>https://xiaoxiaomeow.github.io/website/publications/computable-one-way-functions-on-the-reals/</guid><description>&lt;h3 id="abstract"&gt;Abstract&lt;/h3&gt;
 &lt;p&gt;A major open problem in computational complexity is the existence of a one-way function, namely a function from strings to strings which is computationally easy to compute but hard to invert. Levin (2023) formulated the notion of one-way functions from reals (infinite bit-sequences) to reals in terms of computability, and asked whether partial computable one-way functions exist. We give a strong positive answer using the hardness of the halting problem and exhibiting a total computable one-way function.&lt;/p&gt;
 &lt;h3 id="content-overview"&gt;Content Overview&lt;/h3&gt;
 &lt;p&gt;We regard a Turing functional $f$ as a (possibly partial) map (function) from $2^\omega$ to $2^\omega$, that is, $f(x)$ is the real $y$ such that $y(n)=f^x(n)$ (the output of $f$ with oracle $x$ and input $n$).&lt;/p&gt;
@@ -147,7 +147,7 @@ Levin defined a Turing functional $f$ to be &lt;strong&gt;one-way&lt;/strong&gt;
 &lt;ul&gt;
 &lt;li&gt;talk -
 &lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Dimensionality and randomness</title><link>https://lcs.ios.ac.cn/~zhangxy/publications/dimensionality-and-randomness/</link><pubDate>Sat, 11 May 2024 00:00:00 +0000</pubDate><guid>https://lcs.ios.ac.cn/~zhangxy/publications/dimensionality-and-randomness/</guid><description>&lt;h3 id="abstract"&gt;Abstract&lt;/h3&gt;
+&lt;/ul&gt;</description></item><item><title>Dimensionality and randomness</title><link>https://xiaoxiaomeow.github.io/website/publications/dimensionality-and-randomness/</link><pubDate>Sat, 11 May 2024 00:00:00 +0000</pubDate><guid>https://xiaoxiaomeow.github.io/website/publications/dimensionality-and-randomness/</guid><description>&lt;h3 id="abstract"&gt;Abstract&lt;/h3&gt;
 &lt;p&gt;Arranging the bits of a random string or real into k columns of a two-dimensional array or higher dimensional structure is typically accompanied with loss in the Kolmogorov complexity of the columns, which depends on k. We quantify and characterize this phenomenon for arrays and trees and its relationship to negligible classes.&lt;/p&gt;
 &lt;h3 id="content-overview"&gt;Content Overview&lt;/h3&gt;
 &lt;p&gt;Let $K(\cdot)$ denote the
@@ -175,7 +175,7 @@ Levin defined a Turing functional $f$ to be &lt;strong&gt;one-way&lt;/strong&gt;
 &lt;/li&gt;
 &lt;li&gt;A related paper by Laurent Bienvenu, Christopher P. Porter,
 &lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Growth and irreducibility in path-incompressible trees</title><link>https://lcs.ios.ac.cn/~zhangxy/publications/growth-and-irreducibility-in-path-incompressible-trees/</link><pubDate>Fri, 01 Mar 2024 00:00:00 +0000</pubDate><guid>https://lcs.ios.ac.cn/~zhangxy/publications/growth-and-irreducibility-in-path-incompressible-trees/</guid><description>&lt;h3 id="abstract"&gt;Abstract&lt;/h3&gt;
+&lt;/ul&gt;</description></item><item><title>Growth and irreducibility in path-incompressible trees</title><link>https://xiaoxiaomeow.github.io/website/publications/growth-and-irreducibility-in-path-incompressible-trees/</link><pubDate>Fri, 01 Mar 2024 00:00:00 +0000</pubDate><guid>https://xiaoxiaomeow.github.io/website/publications/growth-and-irreducibility-in-path-incompressible-trees/</guid><description>&lt;h3 id="abstract"&gt;Abstract&lt;/h3&gt;
 &lt;p&gt;We study effective randomness-preserving transformations of path-incompressible trees. Some path-incompressible trees with infinitely many paths do not compute perfect path-random trees with computable oracle-use. Sparse perfect path-incompressible trees can be effectively densified, almost surely. We characterize the branching density of path-random trees.&lt;/p&gt;
 &lt;h3 id="content-overview"&gt;Content Overview&lt;/h3&gt;
 &lt;p&gt;A &lt;strong&gt;string&lt;/strong&gt; is a finite binary sequence, and a &lt;strong&gt;real&lt;/strong&gt; is an infinite one. A &lt;strong&gt;tree&lt;/strong&gt; is a set of finite strings closed under prefix. A real $x$ is a path of a tree $T$ if $\sigma\prec x$ implies $\sigma\in T$. A string branches in a tree $T$ if it has at least $2$ incomparable extensions in $T$.&lt;/p&gt;
@@ -191,7 +191,7 @@ Levin defined a Turing functional $f$ to be &lt;strong&gt;one-way&lt;/strong&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>$n$-r.e. plus left-r.e.</title><link>https://lcs.ios.ac.cn/~zhangxy/open-problems/n-r.e.-plus-left-r.e/</link><pubDate>Wed, 01 Nov 2023 00:00:00 +0000</pubDate><guid>https://lcs.ios.ac.cn/~zhangxy/open-problems/n-r.e.-plus-left-r.e/</guid><description>&lt;h3 id="definitions"&gt;Definitions&lt;/h3&gt;
+&lt;/ul&gt;</description></item><item><title>$n$-r.e. plus left-r.e.</title><link>https://xiaoxiaomeow.github.io/website/open-problems/n-r.e.-plus-left-r.e/</link><pubDate>Wed, 01 Nov 2023 00:00:00 +0000</pubDate><guid>https://xiaoxiaomeow.github.io/website/open-problems/n-r.e.-plus-left-r.e/</guid><description>&lt;h3 id="definitions"&gt;Definitions&lt;/h3&gt;
 &lt;p&gt;Let $A\subset\omega$. $A$ is &lt;strong&gt;$n$-r.e.&lt;/strong&gt; if there is a computable function $f(a,s)$ such that for all $a\in\omega$,&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;$f(a,0)=0$,&lt;/li&gt;
@@ -214,7 +214,7 @@ Levin defined a Turing functional $f$ to be &lt;strong&gt;one-way&lt;/strong&gt;
 &lt;ul&gt;
 &lt;li&gt;open problem -
 &lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Disk Game</title><link>https://lcs.ios.ac.cn/~zhangxy/open-problems/disk-game/</link><pubDate>Wed, 01 Nov 2023 00:00:00 +0000</pubDate><guid>https://lcs.ios.ac.cn/~zhangxy/open-problems/disk-game/</guid><description>&lt;h3 id="the-game"&gt;The game&lt;/h3&gt;
+&lt;/ul&gt;</description></item><item><title>Disk Game</title><link>https://xiaoxiaomeow.github.io/website/open-problems/disk-game/</link><pubDate>Wed, 01 Nov 2023 00:00:00 +0000</pubDate><guid>https://xiaoxiaomeow.github.io/website/open-problems/disk-game/</guid><description>&lt;h3 id="the-game"&gt;The game&lt;/h3&gt;
 &lt;p&gt;Given parameters $(l,c,q)$. For convenience you can assume that $l$ is very large, $c=4$ and $q=1/2$. Consider the following game between a &lt;strong&gt;coder&lt;/strong&gt; and a &lt;strong&gt;destroyer&lt;/strong&gt;. The coder has spaces $f(\tau)$ indexed by $\tau\in 2^{\leq l}$ (all binary strings of length $\leq l$ which are called codes). He will allocate sources, which are also binary strings of length $\leq l$, into these $f(\tau)$. He will follow some requirements when doing the allocation.&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;Each source $\sigma\in 2^{\leq l}$ is in $f(\tau)$ for some undestroyed $\tau$.&lt;/li&gt;
@@ -229,7 +229,7 @@ Levin defined a Turing functional $f$ to be &lt;strong&gt;one-way&lt;/strong&gt;
 &lt;/ul&gt;
 &lt;p&gt;The destroyer wins if the coder cannot meet the requirements before the end of the $(2^l\cdot q)^\text{th}$ round. The coder wins if he survives this number of rounds.&lt;/p&gt;
 &lt;h3 id="the-problem"&gt;The problem&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Question.&lt;/strong&gt; Is there $c$ and $q$ such that the coder wins in the game $(l,c,q)$ for all $l$? What is the winning strategy?&lt;/p&gt;</description></item><item><title>String Cover</title><link>https://lcs.ios.ac.cn/~zhangxy/open-problems/string-cover/</link><pubDate>Wed, 01 Nov 2023 00:00:00 +0000</pubDate><guid>https://lcs.ios.ac.cn/~zhangxy/open-problems/string-cover/</guid><description>&lt;h3 id="definitions"&gt;Definitions&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Question.&lt;/strong&gt; Is there $c$ and $q$ such that the coder wins in the game $(l,c,q)$ for all $l$? What is the winning strategy?&lt;/p&gt;</description></item><item><title>String Cover</title><link>https://xiaoxiaomeow.github.io/website/open-problems/string-cover/</link><pubDate>Wed, 01 Nov 2023 00:00:00 +0000</pubDate><guid>https://xiaoxiaomeow.github.io/website/open-problems/string-cover/</guid><description>&lt;h3 id="definitions"&gt;Definitions&lt;/h3&gt;
 &lt;p&gt;Let $K(\cdot)$ denote the
 . $2^{&lt;\omega}$ is the set of all binary strings of finite length. $\log$ is the logarithm with base $2$.&lt;/p&gt;
 &lt;p&gt;For $\sigma\in 2^{&lt;\omega}$, an $(n,c)$-cover of $\sigma$ is a finite set of strings $A_\sigma$ such that&lt;/p&gt;
@@ -245,7 +245,7 @@ Levin defined a Turing functional $f$ to be &lt;strong&gt;one-way&lt;/strong&gt;
 &lt;ul&gt;
 &lt;li&gt;article -
 &lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Compression of enumerations and gain</title><link>https://lcs.ios.ac.cn/~zhangxy/events/2023hangzhou/</link><pubDate>Tue, 17 Oct 2023 00:00:00 +0000</pubDate><guid>https://lcs.ios.ac.cn/~zhangxy/events/2023hangzhou/</guid><description>&lt;h3 id="abstract"&gt;Abstract&lt;/h3&gt;
+&lt;/ul&gt;</description></item><item><title>Compression of enumerations and gain</title><link>https://xiaoxiaomeow.github.io/website/events/2023hangzhou/</link><pubDate>Tue, 17 Oct 2023 00:00:00 +0000</pubDate><guid>https://xiaoxiaomeow.github.io/website/events/2023hangzhou/</guid><description>&lt;h3 id="abstract"&gt;Abstract&lt;/h3&gt;
 &lt;p&gt;I will talk about how information in a recursive enumeration can be compressed, in the sense of relative Kolmogorov complexity (rK). We introduce a strong and a weak form of compression, and we also care about the gain of compressions. It turns out that the existence of strong gainless compression is a key to provide a join operator on r.e. rK degrees, making the degree structure dense. I&amp;rsquo;ll show that strong compression and weak gainless compression exist for any recursive enumeration. I&amp;rsquo;ll also talk about a positional game that is crucial toward obtaining a strong gainless compression.&lt;/p&gt;
 &lt;h3 id="links-and-resources"&gt;Links and resources&lt;/h3&gt;
 &lt;ul&gt;
@@ -262,7 +262,7 @@ Levin defined a Turing functional $f$ to be &lt;strong&gt;one-way&lt;/strong&gt;
 &lt;/li&gt;
 &lt;li&gt;open problem -
 &lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Compression of enumerations and gain</title><link>https://lcs.ios.ac.cn/~zhangxy/publications/compression-of-enumerations-and-gain/</link><pubDate>Thu, 06 Apr 2023 00:00:00 +0000</pubDate><guid>https://lcs.ios.ac.cn/~zhangxy/publications/compression-of-enumerations-and-gain/</guid><description>&lt;h3 id="abstract"&gt;Abstract&lt;/h3&gt;
+&lt;/ul&gt;</description></item><item><title>Compression of enumerations and gain</title><link>https://xiaoxiaomeow.github.io/website/publications/compression-of-enumerations-and-gain/</link><pubDate>Thu, 06 Apr 2023 00:00:00 +0000</pubDate><guid>https://xiaoxiaomeow.github.io/website/publications/compression-of-enumerations-and-gain/</guid><description>&lt;h3 id="abstract"&gt;Abstract&lt;/h3&gt;
 &lt;p&gt;We study the compressibility of enumerations, and its role in the relative Kolmogorov complexity of computably enumerable sets, with respect to density. With repspect to a strong and a weak form of compression, we examine the gain: the amount of auxiliary information embedded in the compressed enumeration. Strong compression and weak gainless compression is shown for any computably enumerable set, and a positional game is studied toward understanding strong gainless compression.&lt;/p&gt;
 &lt;h3 id="content-overview"&gt;Content Overview&lt;/h3&gt;
 &lt;p&gt;Let $C(\cdot|\cdot)$ denote the
@@ -297,7 +297,7 @@ Levin defined a Turing functional $f$ to be &lt;strong&gt;one-way&lt;/strong&gt;
 &lt;/li&gt;
 &lt;li&gt;open problem -
 &lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Even Number Game</title><link>https://lcs.ios.ac.cn/~zhangxy/open-problems/even-number-game/</link><pubDate>Thu, 06 Apr 2023 00:00:00 +0000</pubDate><guid>https://lcs.ios.ac.cn/~zhangxy/open-problems/even-number-game/</guid><description>&lt;h3 id="the-game"&gt;The game&lt;/h3&gt;
+&lt;/ul&gt;</description></item><item><title>Even Number Game</title><link>https://xiaoxiaomeow.github.io/website/open-problems/even-number-game/</link><pubDate>Thu, 06 Apr 2023 00:00:00 +0000</pubDate><guid>https://xiaoxiaomeow.github.io/website/open-problems/even-number-game/</guid><description>&lt;h3 id="the-game"&gt;The game&lt;/h3&gt;
 &lt;p&gt;Given $k$, consider the following game of $2$ players. In each round,&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;player 1 chooses a set $R$ of $k$ natural numbers that he has not yet chosen earlier&lt;/li&gt;
@@ -317,7 +317,7 @@ wins.&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;open problem -
 &lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>VCD vs. RTD</title><link>https://lcs.ios.ac.cn/~zhangxy/open-problems/vcd-and-rtd/</link><pubDate>Tue, 28 Mar 2023 00:00:00 +0000</pubDate><guid>https://lcs.ios.ac.cn/~zhangxy/open-problems/vcd-and-rtd/</guid><description>&lt;h3 id="definitions"&gt;Definitions&lt;/h3&gt;
+&lt;/ul&gt;</description></item><item><title>VCD vs. RTD</title><link>https://xiaoxiaomeow.github.io/website/open-problems/vcd-and-rtd/</link><pubDate>Tue, 28 Mar 2023 00:00:00 +0000</pubDate><guid>https://xiaoxiaomeow.github.io/website/open-problems/vcd-and-rtd/</guid><description>&lt;h3 id="definitions"&gt;Definitions&lt;/h3&gt;
 &lt;p&gt;Given $n$, let $2^n$ be the set of all $n$-bits binary strings, and $[n]=\\{0,1,\cdots,n-1\\}$. Given a class $\mathcal{C}\subset 2^n$.&lt;/p&gt;
 &lt;p&gt;The &lt;strong&gt;VC dimension&lt;/strong&gt;, $\text{VCD}(\mathcal{C})$ is the maximum $|A|$ such that each binary string on $A$ can be extended to a member in $\mathcal{C}$, i.e.&lt;/p&gt;
 $$\text{VCD}(\mathcal{C})=\max\\{|A|:A\subset [n],|\\{c\upharpoonright_A:c\in\mathcal{C}\\}|=2^{|A|}\\}$$&lt;p&gt;The &lt;strong&gt;best-case teaching dimension&lt;/strong&gt;, $\text{TD}_{min}(\mathcal{C})$ is the minimum $|B|$ such that the restriction of some $c\in\mathcal{C}$ on $B$ is enough to identify that element in $\mathcal{C}$, i.e.&lt;/p&gt;

@@ -1,3 +1,3 @@
 User-agent: *
 
-Sitemap: https://lcs.ios.ac.cn/~zhangxy/sitemap.xml
+Sitemap: https://xiaoxiaomeow.github.io/website/sitemap.xml

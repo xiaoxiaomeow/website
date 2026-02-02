@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>RK Degree | Xiaoyan Zhang</title><link>https://lcs.ios.ac.cn/~zhangxy/tags/rk-degree/</link><atom:link href="https://lcs.ios.ac.cn/~zhangxy/tags/rk-degree/index.xml" rel="self" type="application/rss+xml"/><description>RK Degree</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Wed, 01 Nov 2023 00:00:00 +0000</lastBuildDate><image><url>https://lcs.ios.ac.cn/~zhangxy/media/icon_hu_15490bd64b20e8d9.png</url><title>RK Degree</title><link>https://lcs.ios.ac.cn/~zhangxy/tags/rk-degree/</link></image><item><title>$n$-r.e. plus left-r.e.</title><link>https://lcs.ios.ac.cn/~zhangxy/open-problems/n-r.e.-plus-left-r.e/</link><pubDate>Wed, 01 Nov 2023 00:00:00 +0000</pubDate><guid>https://lcs.ios.ac.cn/~zhangxy/open-problems/n-r.e.-plus-left-r.e/</guid><description>&lt;h3 id="definitions"&gt;Definitions&lt;/h3&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>RK Degree | Xiaoyan Zhang</title><link>https://xiaoxiaomeow.github.io/website/tags/rk-degree/</link><atom:link href="https://xiaoxiaomeow.github.io/website/tags/rk-degree/index.xml" rel="self" type="application/rss+xml"/><description>RK Degree</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Wed, 01 Nov 2023 00:00:00 +0000</lastBuildDate><image><url>https://xiaoxiaomeow.github.io/website/media/icon_hu_15490bd64b20e8d9.png</url><title>RK Degree</title><link>https://xiaoxiaomeow.github.io/website/tags/rk-degree/</link></image><item><title>$n$-r.e. plus left-r.e.</title><link>https://xiaoxiaomeow.github.io/website/open-problems/n-r.e.-plus-left-r.e/</link><pubDate>Wed, 01 Nov 2023 00:00:00 +0000</pubDate><guid>https://xiaoxiaomeow.github.io/website/open-problems/n-r.e.-plus-left-r.e/</guid><description>&lt;h3 id="definitions"&gt;Definitions&lt;/h3&gt;
 &lt;p&gt;Let $A\subset\omega$. $A$ is &lt;strong&gt;$n$-r.e.&lt;/strong&gt; if there is a computable function $f(a,s)$ such that for all $a\in\omega$,&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;$f(a,0)=0$,&lt;/li&gt;
@@ -21,7 +21,7 @@
 &lt;ul&gt;
 &lt;li&gt;open problem -
 &lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Disk Game</title><link>https://lcs.ios.ac.cn/~zhangxy/open-problems/disk-game/</link><pubDate>Wed, 01 Nov 2023 00:00:00 +0000</pubDate><guid>https://lcs.ios.ac.cn/~zhangxy/open-problems/disk-game/</guid><description>&lt;h3 id="the-game"&gt;The game&lt;/h3&gt;
+&lt;/ul&gt;</description></item><item><title>Disk Game</title><link>https://xiaoxiaomeow.github.io/website/open-problems/disk-game/</link><pubDate>Wed, 01 Nov 2023 00:00:00 +0000</pubDate><guid>https://xiaoxiaomeow.github.io/website/open-problems/disk-game/</guid><description>&lt;h3 id="the-game"&gt;The game&lt;/h3&gt;
 &lt;p&gt;Given parameters $(l,c,q)$. For convenience you can assume that $l$ is very large, $c=4$ and $q=1/2$. Consider the following game between a &lt;strong&gt;coder&lt;/strong&gt; and a &lt;strong&gt;destroyer&lt;/strong&gt;. The coder has spaces $f(\tau)$ indexed by $\tau\in 2^{\leq l}$ (all binary strings of length $\leq l$ which are called codes). He will allocate sources, which are also binary strings of length $\leq l$, into these $f(\tau)$. He will follow some requirements when doing the allocation.&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;Each source $\sigma\in 2^{\leq l}$ is in $f(\tau)$ for some undestroyed $\tau$.&lt;/li&gt;
@@ -36,7 +36,7 @@
 &lt;/ul&gt;
 &lt;p&gt;The destroyer wins if the coder cannot meet the requirements before the end of the $(2^l\cdot q)^\text{th}$ round. The coder wins if he survives this number of rounds.&lt;/p&gt;
 &lt;h3 id="the-problem"&gt;The problem&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Question.&lt;/strong&gt; Is there $c$ and $q$ such that the coder wins in the game $(l,c,q)$ for all $l$? What is the winning strategy?&lt;/p&gt;</description></item><item><title>Compression of enumerations and gain</title><link>https://lcs.ios.ac.cn/~zhangxy/events/2023hangzhou/</link><pubDate>Tue, 17 Oct 2023 00:00:00 +0000</pubDate><guid>https://lcs.ios.ac.cn/~zhangxy/events/2023hangzhou/</guid><description>&lt;h3 id="abstract"&gt;Abstract&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Question.&lt;/strong&gt; Is there $c$ and $q$ such that the coder wins in the game $(l,c,q)$ for all $l$? What is the winning strategy?&lt;/p&gt;</description></item><item><title>Compression of enumerations and gain</title><link>https://xiaoxiaomeow.github.io/website/events/2023hangzhou/</link><pubDate>Tue, 17 Oct 2023 00:00:00 +0000</pubDate><guid>https://xiaoxiaomeow.github.io/website/events/2023hangzhou/</guid><description>&lt;h3 id="abstract"&gt;Abstract&lt;/h3&gt;
 &lt;p&gt;I will talk about how information in a recursive enumeration can be compressed, in the sense of relative Kolmogorov complexity (rK). We introduce a strong and a weak form of compression, and we also care about the gain of compressions. It turns out that the existence of strong gainless compression is a key to provide a join operator on r.e. rK degrees, making the degree structure dense. I&amp;rsquo;ll show that strong compression and weak gainless compression exist for any recursive enumeration. I&amp;rsquo;ll also talk about a positional game that is crucial toward obtaining a strong gainless compression.&lt;/p&gt;
 &lt;h3 id="links-and-resources"&gt;Links and resources&lt;/h3&gt;
 &lt;ul&gt;
@@ -53,7 +53,7 @@
 &lt;/li&gt;
 &lt;li&gt;open problem -
 &lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Compression of enumerations and gain</title><link>https://lcs.ios.ac.cn/~zhangxy/publications/compression-of-enumerations-and-gain/</link><pubDate>Thu, 06 Apr 2023 00:00:00 +0000</pubDate><guid>https://lcs.ios.ac.cn/~zhangxy/publications/compression-of-enumerations-and-gain/</guid><description>&lt;h3 id="abstract"&gt;Abstract&lt;/h3&gt;
+&lt;/ul&gt;</description></item><item><title>Compression of enumerations and gain</title><link>https://xiaoxiaomeow.github.io/website/publications/compression-of-enumerations-and-gain/</link><pubDate>Thu, 06 Apr 2023 00:00:00 +0000</pubDate><guid>https://xiaoxiaomeow.github.io/website/publications/compression-of-enumerations-and-gain/</guid><description>&lt;h3 id="abstract"&gt;Abstract&lt;/h3&gt;
 &lt;p&gt;We study the compressibility of enumerations, and its role in the relative Kolmogorov complexity of computably enumerable sets, with respect to density. With repspect to a strong and a weak form of compression, we examine the gain: the amount of auxiliary information embedded in the compressed enumeration. Strong compression and weak gainless compression is shown for any computably enumerable set, and a positional game is studied toward understanding strong gainless compression.&lt;/p&gt;
 &lt;h3 id="content-overview"&gt;Content Overview&lt;/h3&gt;
 &lt;p&gt;Let $C(\cdot|\cdot)$ denote the
@@ -88,7 +88,7 @@
 &lt;/li&gt;
 &lt;li&gt;open problem -
 &lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Even Number Game</title><link>https://lcs.ios.ac.cn/~zhangxy/open-problems/even-number-game/</link><pubDate>Thu, 06 Apr 2023 00:00:00 +0000</pubDate><guid>https://lcs.ios.ac.cn/~zhangxy/open-problems/even-number-game/</guid><description>&lt;h3 id="the-game"&gt;The game&lt;/h3&gt;
+&lt;/ul&gt;</description></item><item><title>Even Number Game</title><link>https://xiaoxiaomeow.github.io/website/open-problems/even-number-game/</link><pubDate>Thu, 06 Apr 2023 00:00:00 +0000</pubDate><guid>https://xiaoxiaomeow.github.io/website/open-problems/even-number-game/</guid><description>&lt;h3 id="the-game"&gt;The game&lt;/h3&gt;
 &lt;p&gt;Given $k$, consider the following game of $2$ players. In each round,&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;player 1 chooses a set $R$ of $k$ natural numbers that he has not yet chosen earlier&lt;/li&gt;
