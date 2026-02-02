@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Left-R.e. Set | Xiaoyan Zhang</title><link>https://lcs.ios.ac.cn/~zhangxy/tags/left-r.e.-set/</link><atom:link href="https://lcs.ios.ac.cn/~zhangxy/tags/left-r.e.-set/index.xml" rel="self" type="application/rss+xml"/><description>Left-R.e. Set</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Wed, 01 Nov 2023 00:00:00 +0000</lastBuildDate><image><url>https://lcs.ios.ac.cn/~zhangxy/media/icon_hu_15490bd64b20e8d9.png</url><title>Left-R.e. Set</title><link>https://lcs.ios.ac.cn/~zhangxy/tags/left-r.e.-set/</link></image><item><title>$n$-r.e. plus left-r.e.</title><link>https://lcs.ios.ac.cn/~zhangxy/open-problems/n-r.e.-plus-left-r.e/</link><pubDate>Wed, 01 Nov 2023 00:00:00 +0000</pubDate><guid>https://lcs.ios.ac.cn/~zhangxy/open-problems/n-r.e.-plus-left-r.e/</guid><description>&lt;h3 id="definitions"&gt;Definitions&lt;/h3&gt;
+&lt;p&gt;Let $A\subset\omega$. $A$ is &lt;strong&gt;$n$-r.e.&lt;/strong&gt; if there is a computable function $f(a,s)$ such that for all $a\in\omega$,&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;$f(a,0)=0$,&lt;/li&gt;
+&lt;li&gt;$|\\{s:f(a,s)\neq f(a,s+1)\\}|\leq n$,&lt;/li&gt;
+&lt;li&gt;$\lim_{s\to\infty}f(a,s)=\chi_A(a)$.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Note that $1$-r.e. sets are just r.e. sets; $2$-r.e. sets are also called d.r.e. sets, which are the differences of two r.e. sets.&lt;/p&gt;
+&lt;p&gt;$A$ is &lt;strong&gt;left-r.e.&lt;/strong&gt; if the corresponding real $\alpha=\sum_{a\in A}2^{-a}$ is a left-r.e. real. That is, $\\{q\in\mathbb{Q}:q&lt;\alpha\\}$ is an r.e. set.&lt;/p&gt;
+&lt;p&gt;The &lt;strong&gt;first $n$ bits of $A$&lt;/strong&gt;, denoted by $A\upharpoonright_n$, is the $n$-bit binary string $\chi_A(0)\chi_A(1)\cdots\chi_A(n-1)$.&lt;/p&gt;
+&lt;p&gt;Let $A,B\subset\omega$. $A$ is &lt;strong&gt;ibT-reducible&lt;/strong&gt; to $B$, written $A\leq_{ibT}B$, if there is a partial computable function $f$ that maps $B\upharpoonright_n$ to $A\upharpoonright_n$ for each $n$.&lt;/p&gt;
+&lt;p&gt;$A$ is &lt;strong&gt;rK-reducible&lt;/strong&gt; to $B$, written $A\leq_{rK}B$, if there is a constant $k$ and a partial computable function $f$ that maps $B\upharpoonright_n$ to an index $e$, such that $|W_e|\leq k$ and $A\upharpoonright_n\in W_e$, where $W_e$ is the $e^\text{th}$ r.e. set.&lt;/p&gt;
+&lt;p&gt;$A$ is &lt;strong&gt;ibT-equivalent&lt;/strong&gt; to $B$, written $A\equiv_{ibT}B$, if $A\leq_{ibT}B$ and $B\leq_{ibT}A$. Same for $\equiv_{rk}$.&lt;/p&gt;
+&lt;h3 id="known-facts"&gt;Known facts&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Fact.&lt;/strong&gt; Every $2$-r.e. and left-r.e. set is ibT-equivalent (and thus rK-equivalent) to an r.e. set.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Fact.&lt;/strong&gt; There is a $3$-r.e. and left-r.e. set, which is not ibT-equivalent to any r.e. set.&lt;/p&gt;
+&lt;h3 id="the-problem"&gt;The problem&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Question.&lt;/strong&gt; Is every $3$-r.e. and left-r.e. set rK-equivalent to an r.e. set? Or, is there a $3$-r.e. and left-r.e. set that is not rK-equivalent to any r.e. set?&lt;/p&gt;
+&lt;p&gt;Any answer changing the $3$-r.e. assumption to $4$-r.e., or $n$-r.e. for even larger $n$, may also be useful.&lt;/p&gt;
+&lt;h3 id="relevant-contents"&gt;Relevant contents&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;open problem -
+&lt;/li&gt;
+&lt;/ul&gt;</description></item></channel></rss>

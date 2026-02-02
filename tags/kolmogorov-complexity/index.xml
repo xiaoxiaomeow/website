@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Kolmogorov Complexity | Xiaoyan Zhang</title><link>https://lcs.ios.ac.cn/~zhangxy/tags/kolmogorov-complexity/</link><atom:link href="https://lcs.ios.ac.cn/~zhangxy/tags/kolmogorov-complexity/index.xml" rel="self" type="application/rss+xml"/><description>Kolmogorov Complexity</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Thu, 11 Jul 2024 00:00:00 +0000</lastBuildDate><image><url>https://lcs.ios.ac.cn/~zhangxy/media/icon_hu_15490bd64b20e8d9.png</url><title>Kolmogorov Complexity</title><link>https://lcs.ios.ac.cn/~zhangxy/tags/kolmogorov-complexity/</link></image><item><title>Dimensionality and randomness</title><link>https://lcs.ios.ac.cn/~zhangxy/events/2024singaporemath/</link><pubDate>Thu, 11 Jul 2024 00:00:00 +0000</pubDate><guid>https://lcs.ios.ac.cn/~zhangxy/events/2024singaporemath/</guid><description>&lt;h3 id="abstract"&gt;Abstract&lt;/h3&gt;
+&lt;p&gt;The deficiency of a string is the maximum number of bits it can be compressed. We study sets of strings with finite (bounded) deficiency, which are called incompressible sets. Among them, observation shows that &amp;ldquo;thin&amp;rdquo; ones cannot be effectively transformed into &amp;ldquo;fat&amp;rdquo; ones unless they are complete. For example, a random real cannot compute an incompressible tree with infinitely many paths unless it is complete. In this talk, we provide several theorems in this form, and quantify what conditions are needed on the fat set to prevent it from being computed from a thin one.&lt;/p&gt;
+&lt;h3 id="links-and-resources"&gt;Links and resources&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="relevant-contents"&gt;Relevant contents&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;article -
+&lt;/li&gt;
+&lt;li&gt;article -
+&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>Dimensionality and randomness</title><link>https://lcs.ios.ac.cn/~zhangxy/publications/dimensionality-and-randomness/</link><pubDate>Sat, 11 May 2024 00:00:00 +0000</pubDate><guid>https://lcs.ios.ac.cn/~zhangxy/publications/dimensionality-and-randomness/</guid><description>&lt;h3 id="abstract"&gt;Abstract&lt;/h3&gt;
+&lt;p&gt;Arranging the bits of a random string or real into k columns of a two-dimensional array or higher dimensional structure is typically accompanied with loss in the Kolmogorov complexity of the columns, which depends on k. We quantify and characterize this phenomenon for arrays and trees and its relationship to negligible classes.&lt;/p&gt;
+&lt;h3 id="content-overview"&gt;Content Overview&lt;/h3&gt;
+&lt;p&gt;Let $K(\cdot)$ denote the
+. The &lt;strong&gt;deficiency&lt;/strong&gt; $d(\sigma)$ of a string $\sigma$ is $|\sigma|-K(\sigma)$. The &lt;strong&gt;deficiency&lt;/strong&gt; of a set of strings $E$ is $d(E)=\sup_{\sigma\in E}d(\sigma)$. $E$ is &lt;strong&gt;incompressible&lt;/strong&gt; if it has finite deficiency.&lt;/p&gt;
+&lt;p&gt;Generally it is hard to transform &amp;ldquo;thin&amp;rdquo; set of incompressible strings, e.g. the set of prefixes of a random real to a &amp;ldquo;fat&amp;rdquo; set of incompressible strings, e.g. a tree. We give two theorems based on this observation, and also give positive results to show how &amp;ldquo;fat&amp;rdquo; the set needs to be in order to make this transformation hard.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Theorem.&lt;/strong&gt; No incomplete random real computes an $g$-fat set of incompressible strings, if $g$ is a recursive order with $\lim_n n/g(n)=0$.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Theorem.&lt;/strong&gt; Every random real computes an $n/(\log n)^2$-fat set of incompressible strings.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Theorem.&lt;/strong&gt; No incomplete random real computes a proper pruned incompressible tree.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Theorem.&lt;/strong&gt; Every random real computes a perfect weakly-incompressible tree.&lt;/p&gt;
+&lt;p&gt;These results have a connection to deep $\Pi^0_1$ classes, and we show that they are not direct corollary of previous results.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Theorem.&lt;/strong&gt; There exists a perfect pruned incompressible tree $T\leq_T\emptyset''$ which is not a member of any $\Pi^0_1$ class.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Theorem.&lt;/strong&gt; For each $c$, the class of $c$-incompressible perfect trees which are not members of any deep $\Pi^0_1$ class is comeager in the space of $c$-incompressible trees.&lt;/p&gt;
+&lt;p&gt;Finally we study the lost of deficiency as a result of growth of &amp;ldquo;fatness&amp;rdquo;, and also with a positive result.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Theorem.&lt;/strong&gt; No incomplete random real computes a tree $T$ with $\log|T\cap 2^n|\geq 2\log\log|T\cap 2^n|+d(T\cap 2^n)$.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Theorem.&lt;/strong&gt; No incomplete random real computes a tree $T$ and an order $g$ with $\log|T\cap 2^n|\geq g(n)+d(T\cap 2^n)$ such that $n\mapsto|T\cap 2^n|$ is recursive.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Theorem.&lt;/strong&gt; For any recursive order $g$, every random real computes a perfect pruned incompressible tree $T$ with $\log|T\cap 2^n|=g(n)$ and $\lim_n(\log|T\cap 2^n|-d(T\cap 2^n))=\infty$.&lt;/p&gt;
+&lt;h3 id="open-problems"&gt;Open problems&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Question.&lt;/strong&gt; Is it true that no incomplete random real computes a tree $T$ and an order $g$ with $\log|T\cap 2^n|\geq g(n)+d(T\cap 2^n)$?&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Question.&lt;/strong&gt; How to define a deep $\Pi^0_2$ class or the depth for higher arithmetical classes?&lt;/p&gt;
+&lt;h3 id="links-and-resources"&gt;Links and resources&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;/li&gt;
+&lt;li&gt;A related paper by Laurent Bienvenu, Christopher P. Porter,
+&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>Growth and irreducibility in path-incompressible trees</title><link>https://lcs.ios.ac.cn/~zhangxy/publications/growth-and-irreducibility-in-path-incompressible-trees/</link><pubDate>Fri, 01 Mar 2024 00:00:00 +0000</pubDate><guid>https://lcs.ios.ac.cn/~zhangxy/publications/growth-and-irreducibility-in-path-incompressible-trees/</guid><description>&lt;h3 id="abstract"&gt;Abstract&lt;/h3&gt;
+&lt;p&gt;We study effective randomness-preserving transformations of path-incompressible trees. Some path-incompressible trees with infinitely many paths do not compute perfect path-random trees with computable oracle-use. Sparse perfect path-incompressible trees can be effectively densified, almost surely. We characterize the branching density of path-random trees.&lt;/p&gt;
+&lt;h3 id="content-overview"&gt;Content Overview&lt;/h3&gt;
+&lt;p&gt;A &lt;strong&gt;string&lt;/strong&gt; is a finite binary sequence, and a &lt;strong&gt;real&lt;/strong&gt; is an infinite one. A &lt;strong&gt;tree&lt;/strong&gt; is a set of finite strings closed under prefix. A real $x$ is a path of a tree $T$ if $\sigma\prec x$ implies $\sigma\in T$. A string branches in a tree $T$ if it has at least $2$ incomparable extensions in $T$.&lt;/p&gt;
+&lt;p&gt;Let $K(\cdot)$ denote the
+. The &lt;strong&gt;deficiency&lt;/strong&gt; of a string $\sigma$ is $|\sigma|-K(\sigma)$. The &lt;strong&gt;deficiency&lt;/strong&gt; of a set of strings is the supremum of the deficiencies of its members.&lt;/p&gt;
+&lt;p&gt;A tree is &lt;strong&gt;path-incompressible&lt;/strong&gt; if it has finite deficiency. A tree is &lt;strong&gt;proper&lt;/strong&gt; if it has infinitely many paths. A tree $T$ is &lt;strong&gt;perfect&lt;/strong&gt; if each string in $T$ branches in $T$.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Theorem.&lt;/strong&gt; There is a path-incompressible proper tree that does not wtt-compute any path-incompressible perfect tree.&lt;/p&gt;
+&lt;h3 id="open-problem"&gt;Open problem&lt;/h3&gt;
+&lt;p&gt;Is there a path-incompressible proper tree that does not compute any path-incompressible perfect tree?&lt;/p&gt;
+&lt;h3 id="links-and-resources"&gt;Links and resources&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>Compression of enumerations and gain</title><link>https://lcs.ios.ac.cn/~zhangxy/events/2023hangzhou/</link><pubDate>Tue, 17 Oct 2023 00:00:00 +0000</pubDate><guid>https://lcs.ios.ac.cn/~zhangxy/events/2023hangzhou/</guid><description>&lt;h3 id="abstract"&gt;Abstract&lt;/h3&gt;
+&lt;p&gt;I will talk about how information in a recursive enumeration can be compressed, in the sense of relative Kolmogorov complexity (rK). We introduce a strong and a weak form of compression, and we also care about the gain of compressions. It turns out that the existence of strong gainless compression is a key to provide a join operator on r.e. rK degrees, making the degree structure dense. I&amp;rsquo;ll show that strong compression and weak gainless compression exist for any recursive enumeration. I&amp;rsquo;ll also talk about a positional game that is crucial toward obtaining a strong gainless compression.&lt;/p&gt;
+&lt;h3 id="links-and-resources"&gt;Links and resources&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="relevant-contents"&gt;Relevant contents&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;article -
+&lt;/li&gt;
+&lt;li&gt;open problem -
+&lt;/li&gt;
+&lt;li&gt;open problem -
+&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>Compression of enumerations and gain</title><link>https://lcs.ios.ac.cn/~zhangxy/publications/compression-of-enumerations-and-gain/</link><pubDate>Thu, 06 Apr 2023 00:00:00 +0000</pubDate><guid>https://lcs.ios.ac.cn/~zhangxy/publications/compression-of-enumerations-and-gain/</guid><description>&lt;h3 id="abstract"&gt;Abstract&lt;/h3&gt;
+&lt;p&gt;We study the compressibility of enumerations, and its role in the relative Kolmogorov complexity of computably enumerable sets, with respect to density. With repspect to a strong and a weak form of compression, we examine the gain: the amount of auxiliary information embedded in the compressed enumeration. Strong compression and weak gainless compression is shown for any computably enumerable set, and a positional game is studied toward understanding strong gainless compression.&lt;/p&gt;
+&lt;h3 id="content-overview"&gt;Content Overview&lt;/h3&gt;
+&lt;p&gt;Let $C(\cdot|\cdot)$ denote the
+.&lt;/p&gt;
+&lt;p&gt;Let $A\subset\omega$. The &lt;strong&gt;first $n$ bits of $A$&lt;/strong&gt;, denoted by $A\upharpoonright_n$, is the $n$-bit binary string $\chi_A(0)\chi_A(1)\cdots\chi_A(n-1)$.&lt;/p&gt;
+&lt;p&gt;Let $A,B\subset\omega$. $A$ is &lt;strong&gt;rK-reducible&lt;/strong&gt; to $B$, written $A\leq_{rK} B$, if $C(A\upharpoonright_n|B\upharpoonright_n)\leq O(1)$. Equivalently, if there is a constant $k$ and a partial computable function $f$, such that $f(B\upharpoonright_n)$ outputs an index $e$ such that $A\upharpoonright_n\in W_e$ and $|W_e|\leq k$, where $W_e$ is the $e^\text{th}$ r.e. set.&lt;/p&gt;
+&lt;p&gt;Given r.e. set $A$, we call a r.e. set $D$ a &lt;strong&gt;compression&lt;/strong&gt; of $A$ if $A\leq_{rK} D$.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;The compression is &lt;strong&gt;gainless&lt;/strong&gt; if $D\leq_{rK} A$.&lt;/li&gt;
+&lt;li&gt;The compression is &lt;strong&gt;strong&lt;/strong&gt; if $D\subset 2\mathbb{N}$.&lt;/li&gt;
+&lt;li&gt;The compression is &lt;strong&gt;weak&lt;/strong&gt; if $|D\cap[0,2n)|\leq|A\cap[0,2n)|/2$.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;A set $A$ is well-compressible if it has a gainless strong compression.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Theorem.&lt;/strong&gt; Each rK-complete set (that is, an r.e. set $K$ such that $A\leq_{rK}K$ for any r.e. set $A$) has a strong gainless compression.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Theorem.&lt;/strong&gt; Each r.e. set has a strong compression.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Theorem.&lt;/strong&gt; Each r.e. set has a weak gainless compression.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Theorem.&lt;/strong&gt; Let $r$ represents any of $rK$ reduction, $K$ reduction or $C$ reduction. If r.e. sets $A,B$ both have strong gainless compression and $B&lt;_r A$, then there is an r.e. set $C$ such that $B&lt;_r C&lt;_r A$.&lt;/p&gt;
+&lt;h3 id="open-problem"&gt;Open problem&lt;/h3&gt;
+&lt;p&gt;Does each r.e. set have a strong gainless compression?&lt;/p&gt;
+&lt;h3 id="links-and-resources"&gt;Links and resources&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="relevant-contents"&gt;Relevant contents&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;talk -
+&lt;/li&gt;
+&lt;li&gt;open problem -
+&lt;/li&gt;
+&lt;li&gt;open problem -
+&lt;/li&gt;
+&lt;/ul&gt;</description></item></channel></rss>

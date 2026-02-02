@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Chaitin's Omega | Xiaoyan Zhang</title><link>https://lcs.ios.ac.cn/~zhangxy/tags/chaitins-omega/</link><atom:link href="https://lcs.ios.ac.cn/~zhangxy/tags/chaitins-omega/index.xml" rel="self" type="application/rss+xml"/><description>Chaitin's Omega</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Thu, 01 Jan 2026 00:00:00 +0000</lastBuildDate><image><url>https://lcs.ios.ac.cn/~zhangxy/media/icon_hu_15490bd64b20e8d9.png</url><title>Chaitin's Omega</title><link>https://lcs.ios.ac.cn/~zhangxy/tags/chaitins-omega/</link></image><item><title>A variant of Chaitin's Omega function</title><link>https://lcs.ios.ac.cn/~zhangxy/publications/a-variant-of-chaitins-omega-function/</link><pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate><guid>https://lcs.ios.ac.cn/~zhangxy/publications/a-variant-of-chaitins-omega-function/</guid><description>&lt;h3 id="abstract"&gt;Abstract&lt;/h3&gt;
+&lt;p&gt;We investigate the continuous function $f$ defined by&lt;/p&gt;
+&lt;p&gt;$x\mapsto \sum_{\sigma\le_L x }2^{-K(\sigma)}$&lt;/p&gt;
+&lt;p&gt;as a variant of Chaitin&amp;rsquo;s Omega from the perspective of analysis, computability, and algorithmic randomness. Among other results, we obtain that: (i) $f$ is differentiable precisely at density random points; (ii) $f(x)$ is $x$-random if and only if $x$ is weakly low for $K$ (low for $\Omega$); (iii) the range of $f$ is a null, nowhere dense, perfect $\Pi^0_1(\emptyset')$ class with Hausdorff dimension $1$; (iv) $f(x)\oplus x\ge_T\emptyset'$ for all $x$; (v) there are $2^{\aleph_0}$ many $x$ such that $f(x)$ is not 1-random; (vi) $f$ is not Turing invariant but is Turing invariant on the ideal of $K$-trivial reals. We also discuss the connection between $f$ and other variants of Omega.&lt;/p&gt;
+&lt;h3 id="content-overview"&gt;Content Overview&lt;/h3&gt;
+&lt;h3 id="links-and-resources"&gt;Links and resources&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description></item></channel></rss>

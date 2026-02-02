@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Komogorov Complexity | Xiaoyan Zhang</title><link>https://lcs.ios.ac.cn/~zhangxy/tags/komogorov-complexity/</link><atom:link href="https://lcs.ios.ac.cn/~zhangxy/tags/komogorov-complexity/index.xml" rel="self" type="application/rss+xml"/><description>Komogorov Complexity</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Wed, 01 Nov 2023 00:00:00 +0000</lastBuildDate><image><url>https://lcs.ios.ac.cn/~zhangxy/media/icon_hu_15490bd64b20e8d9.png</url><title>Komogorov Complexity</title><link>https://lcs.ios.ac.cn/~zhangxy/tags/komogorov-complexity/</link></image><item><title>String Cover</title><link>https://lcs.ios.ac.cn/~zhangxy/open-problems/string-cover/</link><pubDate>Wed, 01 Nov 2023 00:00:00 +0000</pubDate><guid>https://lcs.ios.ac.cn/~zhangxy/open-problems/string-cover/</guid><description>&lt;h3 id="definitions"&gt;Definitions&lt;/h3&gt;
+&lt;p&gt;Let $K(\cdot)$ denote the
+. $2^{&lt;\omega}$ is the set of all binary strings of finite length. $\log$ is the logarithm with base $2$.&lt;/p&gt;
+&lt;p&gt;For $\sigma\in 2^{&lt;\omega}$, an $(n,c)$-cover of $\sigma$ is a finite set of strings $A_\sigma$ such that&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;each string $\tau\in A_\sigma$ extends $\sigma$,&lt;/li&gt;
+&lt;li&gt;each infinite binary string $x$ extending $\sigma$ also extends some $\tau\in A_\sigma$,&lt;/li&gt;
+&lt;li&gt;for each $\tau\in A_\sigma$, $K(\tau)\leq K(\sigma)+n$,&lt;/li&gt;
+&lt;li&gt;$-\log\sum_{\tau\in A_\sigma} 2^{-K(\tau)}\geq K(\sigma)+c$.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="the-problem"&gt;The problem&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Question.&lt;/strong&gt; Is is true that for each $c$, there is $n$ such that each string $\sigma\in 2^{&lt;\omega}$ has an $(n,c)$-cover?&lt;/p&gt;
+&lt;h3 id="relevant-contents"&gt;Relevant contents&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;article -
+&lt;/li&gt;
+&lt;/ul&gt;</description></item></channel></rss>
