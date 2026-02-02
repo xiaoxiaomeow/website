@@ -1,0 +1,48 @@
+schema: hugoblox/author/v1
+slug: me
+is_owner: true
+name:
+  display: Xiaoyan Zhang
+  given: Xiaoyan
+  family: Zhang
+  alternate: ''
+  pronunciation: ''
+role: PhD Student
+bio: |
+  My supervisors now are [Prof. Frank Stephan](https://www.comp.nus.edu.sg/~fstephan/) and [Prof. Goh Jun Le](https://blog.nus.edu.sg/gohjunle/). 
+
+  My supervisor at Chinese Academic of Sciences is [Prof. George Barmpalias](http://barmpalias.net/). 
+
+affiliations:
+  - name: Department of Mathematics
+    url: https://www.math.nus.edu.sg/
+  - name: Faculty of Science
+    url: https://www.science.nus.edu.sg/
+  - name: National University of Singapore
+    url: https://nus.edu.sg/
+
+links:
+  - icon: at-symbol
+    url: mailto:xiaoxiaoccat@gmail.com
+    label: E-mail Me
+  - icon: academicons/google-scholar
+    url: https://scholar.google.com/citations?user=eQrXKwcAAAAJ&hl=en
+  - icon: academicons/orcid
+    url: https://orcid.org/0009-0008-4772-2138
+  - icon: academicons/arxiv
+    url: https://arxiv.org/a/xiaoyan_z_1.html
+
+interests:
+  - Mathematical Logic
+  - Recursion Theory
+  - Algorithmic Randomness
+
+education:
+  - degree: MS in Computer Science
+    institution: Chinese Academic of Sciences
+    start: 2022
+    end: 2025
+  - degree: BSc in Mathematics
+    institution: Xi'an Jiaotong University
+    start: 2018
+    end: 2022
